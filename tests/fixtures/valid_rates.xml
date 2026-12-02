@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValCurs Date="25.11.2026" name="Official exchange rate">
+  <Valute ID="EUR">
+    <NumCode>978</NumCode>
+    <CharCode>EUR</CharCode>
+    <Nominal>1</Nominal>
+    <Name>Euro</Name>
+    <Value>20.0996</Value>
+  </Valute>
+  <Valute ID="JPY">
+    <NumCode>392</NumCode>
+    <CharCode>JPY</CharCode>
+    <Nominal>100</Nominal>
+    <Name>Japanese Yen</Name>
+    <Value>11.5217</Value>
+  </Valute>
+  <Valute ID="AUD">
+    <NumCode>036</NumCode>
+    <CharCode>AUD</CharCode>
+    <Nominal>1</Nominal>
+    <Name>Australian Dollar</Name>
+    <Value>12.5000</Value>
+  </Valute>
+</ValCurs>
